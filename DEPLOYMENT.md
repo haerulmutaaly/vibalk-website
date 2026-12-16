@@ -1,4 +1,14 @@
-# Cloudflare Pages Deployment
+# Cloudflare deployment
+
+## Workers Builds: vibalk-website
+
+Run from the repository root containing `package.json` and `wrangler.jsonc`.
+Build command: `npm run build`. Deploy command: `npx wrangler deploy`.
+The Worker serves static assets from `./dist` without a server entry point.
+Test locally without publishing: `npm run build && npx wrangler deploy --dry-run`.
+Only publish after owner approval and legal review.
+
+## Alternative: Cloudflare Pages
 
 - Framework preset: Astro
 - Build command: `npm run build`
