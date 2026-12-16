@@ -1,0 +1,33 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+---
+<MainLayout title="Kontak — Vibalk | Simply Human" description="Hubungi dukungan Vibalk melalui Support@vibalk.com untuk pertanyaan, bantuan akun, dan masukan." canonical="https://vibalk.com/contact">
+<section class="container legal">
+<div class="section-head"><div class="eyebrow">Kontak</div><h1>Hubungi Vibalk.</h1><p class="lead">Pertanyaan, bantuan akun, atau masukan? Hubungi kami di <a href="mailto:Support@vibalk.com">Support@vibalk.com</a>.</p></div>
+<form id="contact-form" class="contact-form">
+<div class="form-field"><label for="name">Nama</label><input id="name" name="name" autocomplete="name" maxlength="100" required /></div>
+<div class="form-field"><label for="email">Email balasan</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required /></div>
+<div class="form-field"><label for="subject">Topik</label><select id="subject" name="subject" required><option value="Bantuan akun">Bantuan akun</option><option value="Pertanyaan umum">Pertanyaan umum</option><option value="Masukan">Masukan</option><option value="Privasi dan data">Privasi dan data</option><option value="Laporan keselamatan">Laporan keselamatan</option></select></div>
+<div class="form-field"><label for="message">Pesan</label><textarea id="message" name="message" rows="6" minlength="10" maxlength="5000" required aria-describedby="privacy-note"></textarea></div>
+<p id="privacy-note" class="muted">Jangan sertakan password, kode OTP, data sensitif, atau materi eksploitasi anak. Informasi yang kamu tulis akan dimasukkan ke draf email.</p>
+<button class="btn" type="submit">Buka aplikasi email →</button>
+<p class="muted form-note">Form ini tidak mengirim atau menyimpan pesan di server website. Aplikasi email akan terbuka dengan draf pesan; periksa lalu kirim sendiri. Jika tidak terbuka, kirim langsung ke <a href="mailto:Support@vibalk.com">Support@vibalk.com</a>.</p>
+<p id="contact-status" class="muted" role="status" aria-live="polite"></p>
+<noscript><p>JavaScript dinonaktifkan. Kirim pesan langsung ke <a href="mailto:Support@vibalk.com">Support@vibalk.com</a>.</p></noscript>
+</form>
+</section>
+</MainLayout>
+<script>
+const form=document.querySelector<HTMLFormElement>('#contact-form');
+form?.addEventListener('submit',event=>{
+ event.preventDefault();
+ if(!form.reportValidity())return;
+ const data=new FormData(form);
+ const subject=`[Vibalk] ${String(data.get('subject'))}`;
+ const body=`Nama: ${String(data.get('name')).trim()}\nEmail balasan: ${String(data.get('email')).trim()}\n\n${String(data.get('message')).trim()}`;
+ const draft=`mailto:Support@vibalk.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+ const status=document.querySelector('#contact-status');
+ if(status)status.textContent='Draf email disiapkan. Pesan belum terkirim; silakan periksa dan kirim melalui aplikasi email Anda.';
+ window.location.href=draft;
+});
+</script>

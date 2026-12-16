@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://vibalk.com/sitemap-index.xml
+Sitemap: https://vibalk.com/sitemap.xml
