@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2026-12-17
+
+- Updated homepage SEO and social previews: Vibalk / Real people. Genuine vibes.
+- Documented discovery, calls, status previews, rolling limits, anti-spam and quota data. Review src/activity.ts when settings change.
+
 ## 2026-12-16
 
 - Replaced favicon with the Android launcher V path (#E0B973 on #0B0B0F); versioned URL avoids the stale favicon cache.
