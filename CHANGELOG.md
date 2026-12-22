@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-23 (beta build 8 — call audio routing)
+
+- /beta page updated to APK build 8 (versionCode 8, 55,508,759 bytes, sha256 8436b693…b2c0):
+  call audio routes to Bluetooth/wired/USB headsets automatically and the in-call selector lets the
+  user pick Phone / Speaker / Bluetooth device / Wired / USB. APK served from
+  `https://vibalk.com/downloads/VIBALK-beta.apk?v=8`; site root `/srv/vibalk-www/20261222-221336`.
+- Live verified: /beta 200 with build 8 + new sha, full APK download sha256 matches, home 200.
+
 ## 2026-12-23 (copy update)
 
 - Removed the camera-drag hint from the Calls card ("Saat video call, geser tampilan kameramu…").
