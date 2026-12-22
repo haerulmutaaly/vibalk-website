@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-23 (copy update)
+
+- Removed the camera-drag hint from the Calls card ("Saat video call, geser tampilan kameramu…").
+- Chat card now says messages/media are end-to-end encrypted; the Privacy lead replaces
+  "tidak mengklaim enkripsi end-to-end" with the actual scope: private chat messages and media are
+  end-to-end encrypted (PQXDH + Double Ratchet); public statuses and profiles are not; no identity
+  verification claim remains.
+- Site root moved to `/srv/vibalk-www/20261222-164709` (nginx `central-web` updated; backup
+  `/root/central-web.bak.20261222-164709`). Live verified: home 200 with new copy and zero occurrences
+  of the old sentence/claim; /beta 200; APK range request 206.
+
 ## 2026-12-23
 
 - Added `/beta` — Beta Tester download page for Android (APK 0.1.0-beta build 7, 52,9 MB, Android 8.0+)
