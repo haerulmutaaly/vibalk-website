@@ -1,3 +1,12 @@
+## 2026-12-23 (beta build 9 — device migration & E2EE session)
+
+- /beta page updated to APK build 9 (versionCode 9, 55,508,759 bytes, sha256 2f896d23…e133503):
+  after clearing app data, reinstalling, or switching phones the chat history starts empty
+  (server-side per-installation history boundary, nothing deleted for the other party),
+  the previous device session is revoked automatically, and new messages keep working
+  after the peer's identity key changes. APK served from
+  `https://vibalk.com/downloads/VIBALK-beta.apk?v=9`.
+
 # CHANGELOG
 
 ## 2026-12-23 (beta build 8 — call audio routing)
