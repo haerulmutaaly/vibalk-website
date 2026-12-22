@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 2026-12-23
+
+- Added `/beta` — Beta Tester download page for Android (APK 0.1.0-beta build 7, 52,9 MB, Android 8.0+)
+  with install steps and the SHA-256 of the APK. Footer "Informasi" now links to it and sitemap.xml lists it.
+- APK is served same-origin from `https://vibalk.com/downloads/VIBALK-beta.apk` (nginx on the VPS mirror,
+  `/etc/nginx/sites-available/central-web`; site root moved to `/srv/vibalk-www/20261222-164229`).
+- Verified live: `/beta/` 200 with title "Beta Tester — Vibalk", homepage footer link present, APK HEAD 200
+  with `application/vnd.android.package-archive` + attachment disposition, full download SHA-256 matches
+  `508b569629a6a92fc653ec0fbf8afa043323a7e78b3c571fd37d0071bfbf86a1`.
+
 ## 2026-12-17
 
 - Updated homepage SEO and social previews: Vibalk / Real people. Genuine vibes.
