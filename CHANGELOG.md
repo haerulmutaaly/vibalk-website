@@ -1,3 +1,11 @@
+## 2026-12-23 (beta build 10 — start chat after device change fix)
+
+- /beta page updated to APK build 10 (versionCode 10, 55,492,375 bytes, sha256 255f1e93…29350f):
+  fixes "Recipient not known yet" when starting a chat on a fresh installation / after the
+  history boundary — the chat screen now resolves the peer via `GET /api/v1/conversations/:id/peer`
+  and newly created conversations are listed immediately. APK served from
+  `https://vibalk.com/downloads/VIBALK-beta-10.apk` (download name `VIBALK-beta.apk`; versioned path avoids the Cloudflare edge cache that ignores query strings).
+
 ## 2026-12-23 (beta build 9 — device migration & E2EE session)
 
 - /beta page updated to APK build 9 (versionCode 9, 55,508,759 bytes, sha256 2f896d23…e133503):
