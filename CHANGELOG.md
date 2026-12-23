@@ -1,3 +1,11 @@
+## 2026-12-23 (beta build 11 — WhatsApp-like messaging reliability)
+
+- /beta page updated to APK build 11 (versionCode 11, 55,508,759 bytes, sha256 6b80fd5e…b2458c8):
+  chat header resolves recipient immediately (local cache + `/api/v1/conversations/:id/peer` with
+  exponential backoff, clear retry state instead of endless Loading), and a changed security code
+  is surfaced with review/verify/accept actions (verified codes are never silently replaced).
+  APK served from `https://vibalk.com/downloads/VIBALK-beta-build11.apk` (download name `VIBALK-beta.apk`; fresh path because Cloudflare edge had cached a 404 during the root switch).
+
 ## 2026-12-23 (beta build 10 — start chat after device change fix)
 
 - /beta page updated to APK build 10 (versionCode 10, 55,492,375 bytes, sha256 255f1e93…29350f):
