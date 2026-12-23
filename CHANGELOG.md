@@ -1,3 +1,11 @@
+## 2026-12-23 (beta build 12 — blue read ticks persist after reopening a chat)
+
+- /beta page updated to APK build 12 (versionCode 12, 55,508,759 bytes, sha256 503e6423…ba354efe):
+  receipt columns (`read_at` / `delivered_at`) are ISO-8601 timestamps, but the chat mapper read
+  `read_at` with a boolean parser, so a reopened chat showed double grey ticks instead of blue.
+  Now parsed as timestamps with a regression unit test (96 tests). Served from
+  `https://vibalk.com/downloads/VIBALK-beta-build12.apk`.
+
 ## 2026-12-23 (beta build 11 — WhatsApp-like messaging reliability)
 
 - /beta page updated to APK build 11 (versionCode 11, 55,508,759 bytes, sha256 6b80fd5e…b2458c8):
