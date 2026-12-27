@@ -1,0 +1,11 @@
+---
+import LegalLayout from '../../../layouts/LegalLayout.astro';
+import { getLegalDoc, legalSlugs } from '../../../data/legal';
+export function getStaticPaths() {
+  return legalSlugs.map((slug) => ({ params: { slug } }));
+}
+const { slug = '' } = Astro.params;
+const doc = getLegalDoc('en', slug);
+if (!doc) throw new Error(`Unknown legal document: ${slug}`);
+---
+<LegalLayout title={doc.title} intro={doc.intro} sections={doc.sections as any} lang="en" alternateHref={`/legal/${slug}/`} />

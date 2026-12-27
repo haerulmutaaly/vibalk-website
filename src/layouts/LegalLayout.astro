@@ -1,5 +1,57 @@
 ---
 import MainLayout from './MainLayout.astro';
-const {title,intro,sections=[]}=Astro.props as {title:string;intro:string;sections:any[]};
+interface LegalSection { id: string; title: string; paras?: string[]; items?: string[]; rows?: [string, string][] }
+interface Props { title: string; intro: string; sections?: LegalSection[]; lang?: 'id' | 'en'; alternateHref: string }
+const { title, intro, sections = [], lang = 'id', alternateHref } = Astro.props as Props;
+const t = lang === 'en' ? {
+  eyebrow: 'Vibalk Public Document',
+  effective: 'Effective date: 27 December 2026',
+  updated: 'Last updated: 27 December 2026',
+  home: '← Home',
+  language: 'Bahasa Indonesia',
+  deleteCta: 'Request account deletion — privacy@vibalk.com',
+  deleteSubject: 'Vibalk%20account%20deletion',
+  deleteBody: 'I%20request%20deletion%20of%20my%20Vibalk%20account%20and%20related%20data.%0AUsername%3A%20',
+  rightsLink: 'How to delete your Vibalk account',
+} : {
+  eyebrow: 'Dokumen Publik Vibalk',
+  effective: 'Tanggal efektif: 27 Desember 2026',
+  updated: 'Terakhir diperbarui: 27 Desember 2026',
+  home: '← Beranda',
+  language: 'English',
+  deleteCta: 'Minta penghapusan akun — privacy@vibalk.com',
+  deleteSubject: 'Penghapusan%20akun%20Vibalk',
+  deleteBody: 'Saya%20meminta%20penghapusan%20akun%20Vibalk%20dan%20data%20terkait.%0AUsername%3A%20',
+  rightsLink: 'Cara menghapus akun Vibalk',
+};
+const isDeletion = Astro.url.pathname.includes('account-deletion');
+const isPrivacy = Astro.url.pathname.includes('privacy-policy');
+const mailto = `mailto:privacy@vibalk.com?subject=${t.deleteSubject}&body=${t.deleteBody}`;
 ---
-<MainLayout title={title} description={intro} canonical={`https://vibalk.com${Astro.url.pathname}`}><section class="container legal"><div class="legal-layout"><aside class="toc"><a href="/">← Beranda</a>{sections.map((s:any)=> <a href={`#${s.id}`}>{s.title}</a>)}</aside><article><div class="eyebrow">Dokumen publik Vibalk</div><h1>{title}</h1><p class="lead">{intro}</p><p class="muted">Tanggal efektif: perlu dikonfirmasi pemilik Vibalk · Terakhir diperbarui: {['privacy-policy','terms-of-service','community-guidelines','data-retention'].some(slug => Astro.url.pathname.includes(slug)) ? '17' : '16'} Desember 2026</p>{sections.map((s:any)=><section id={s.id}><h2>{s.title}</h2>{s.paras?.map((p:any)=><p>{p}</p>)}{s.id==='website' && Astro.url.pathname.includes('account-deletion') && <p><a class="gradient" href="mailto:Support@vibalk.com?subject=Penghapusan%20akun%20Vibalk&body=Saya%20meminta%20penghapusan%20akun%20Vibalk%20dan%20data%20terkait.%0AUsername%3A%20">Minta penghapusan akun — Support@vibalk.com</a></p>}{s.id==='rights' && <p><a href="/legal/account-deletion/">Cara menghapus akun Vibalk</a></p>}{s.items&&<ul>{s.items.map((i:any)=><li>{i}</li>)}</ul>}{s.rows&&<table><thead><tr><th>Data</th><th>Retensi saat ini</th></tr></thead><tbody>{s.rows.map((r:any)=><tr><td>{r[0]}</td><td>{r[1]}</td></tr>)}</tbody></table>}</section>)}</article></div></section></MainLayout>
+<MainLayout title={title} description={intro} canonical={`https://vibalk.com${Astro.url.pathname}`} lang={lang}>
+<section class="container legal">
+<div class="legal-layout">
+<aside class="toc">
+<a href="/">{t.home}</a>
+<a href={alternateHref} hreflang={lang === 'en' ? 'id' : 'en'}>{t.language}</a>
+{sections.map((s) => <a href={`#${s.id}`}>{s.title}</a>)}
+</aside>
+<article>
+<div class="eyebrow">{t.eyebrow}</div>
+<h1>{title}</h1>
+<p class="lead">{intro}</p>
+<p class="muted">{t.effective} · {t.updated}</p>
+{sections.map((s) => (
+<section id={s.id}>
+<h2>{s.title}</h2>
+{s.paras?.map((p) => <p>{p}</p>)}
+{s.id === 'email' && isDeletion && <p><a class="gradient" href={mailto}>{t.deleteCta}</a></p>}
+{s.id === 'rights' && isPrivacy && <p><a href={lang === 'en' ? '/en/legal/account-deletion/' : '/legal/account-deletion/'}>{t.rightsLink}</a></p>}
+{s.items && <ul>{s.items.map((i) => <li>{i}</li>)}</ul>}
+{s.rows && <table><thead><tr><th>Data</th><th>{lang === 'en' ? 'Retention' : 'Retensi'}</th></tr></thead><tbody>{s.rows.map((r) => <tr><td>{r[0]}</td><td>{r[1]}</td></tr>)}</tbody></table>}
+</section>
+))}
+</article>
+</div>
+</section>
+</MainLayout>
