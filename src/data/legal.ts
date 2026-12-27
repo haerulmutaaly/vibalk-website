@@ -8,7 +8,7 @@ export const legalDocs = {
           "id": "scope",
           "title": "Ruang Lingkup dan Pengelola",
           "paras": [
-            "Kebijakan Privasi ini berlaku untuk aplikasi Android VIBALK dan situs vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026.",
+            "Kebijakan Privasi ini berlaku untuk aplikasi Android VIBALK dan situs vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026.",
             "VIBALK adalah layanan social discovery untuk pengguna berusia minimal 18 tahun. Layanan ini tidak ditujukan untuk anak di bawah 18 tahun."
           ]
         },
@@ -77,7 +77,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Kontak",
           "paras": [
-            "Pertanyaan privasi dan permintaan data: privacy@vibalk.com. Dukungan umum: support@vibalk.com. Keselamatan anak dan pengguna: safety@vibalk.com. Laporan kerentanan: security@vibalk.com. Urusan hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Pertanyaan privasi dan permintaan data: privacy@vibalk.com. Dukungan umum: support@vibalk.com. Keselamatan anak dan pengguna: safety@vibalk.com. Laporan kerentanan: security@vibalk.com. Urusan hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         }
       ]
@@ -90,7 +90,7 @@ export const legalDocs = {
           "id": "acceptance",
           "title": "Penerimaan dan Kelayakan",
           "paras": [
-            "Dengan membuat akun atau menggunakan VIBALK, Anda menyatakan berusia minimal 18 tahun dan menyetujui Ketentuan Layanan ini, Kebijakan Privasi, Pedoman Komunitas, dan Standar Keselamatan Anak. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026.",
+            "Dengan membuat akun atau menggunakan VIBALK, Anda menyatakan berusia minimal 18 tahun dan menyetujui Ketentuan Layanan ini, Kebijakan Privasi, Pedoman Komunitas, dan Standar Keselamatan Anak. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026.",
             "Jika Anda tidak setuju dengan ketentuan ini, jangan menggunakan layanan."
           ]
         },
@@ -169,7 +169,7 @@ export const legalDocs = {
           "id": "law",
           "title": "Hukum yang Berlaku",
           "paras": [
-            "Ketentuan ini diatur oleh hukum Republik Indonesia. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Ketentuan ini diatur oleh hukum Republik Indonesia. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         },
         {
@@ -249,7 +249,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Kontak",
           "paras": [
-            "Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         }
       ]
@@ -299,7 +299,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Kontak dan Tanggal Efektif",
           "paras": [
-            "Kontak keselamatan anak dan pengguna: safety@vibalk.com. Urusan hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Kontak keselamatan anak dan pengguna: safety@vibalk.com. Urusan hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         }
       ]
@@ -342,7 +342,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Bantuan",
           "paras": [
-            "Privasi dan data: privacy@vibalk.com. Dukungan umum: support@vibalk.com. Hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Privasi dan data: privacy@vibalk.com. Dukungan umum: support@vibalk.com. Hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         }
       ]
@@ -356,7 +356,7 @@ export const legalDocs = {
           "title": "Prinsip",
           "paras": [
             "Kami menerapkan minimisasi data dan menyimpan data hanya selama diperlukan untuk menyediakan layanan, menjaga keamanan, menangani laporan dan sengketa, atau memenuhi kewajiban hukum. Data yang tidak lagi diperlukan dihapus atau dianonimkan. Salinan backup dihapus sesuai siklus backup yang berlaku.",
-            "Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         },
         {
@@ -412,7 +412,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Kontak",
           "paras": [
-            "Privasi: privacy@vibalk.com. Umum: support@vibalk.com. Hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Subang, Jawa Barat, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
+            "Privasi: privacy@vibalk.com. Umum: support@vibalk.com. Hukum: legal@vibalk.com. Pengelola: Haerul Muta’aly (Individual Developer), VIBALK, berlokasi usaha di Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia. Situs: vibalk.com. Kontak: support@vibalk.com (umum), privacy@vibalk.com (privasi dan data pribadi), safety@vibalk.com (keselamatan anak dan pengguna), security@vibalk.com (laporan kerentanan keamanan), legal@vibalk.com (urusan hukum). Tanggal efektif: 27 Desember 2026."
           ]
         }
       ]
@@ -427,7 +427,7 @@ export const legalDocs = {
           "id": "scope",
           "title": "Scope and Operator",
           "paras": [
-            "This Privacy Policy applies to the VIBALK Android app and vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026.",
+            "This Privacy Policy applies to the VIBALK Android app and vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026.",
             "VIBALK is a social discovery service for users aged at least 18. It is not intended for children under 18."
           ]
         },
@@ -496,7 +496,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Contact",
           "paras": [
-            "Privacy questions and data requests: privacy@vibalk.com. General support: support@vibalk.com. Child and user safety: safety@vibalk.com. Vulnerability reports: security@vibalk.com. Legal matters: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "Privacy questions and data requests: privacy@vibalk.com. General support: support@vibalk.com. Child and user safety: safety@vibalk.com. Vulnerability reports: security@vibalk.com. Legal matters: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         }
       ]
@@ -509,7 +509,7 @@ export const legalDocs = {
           "id": "acceptance",
           "title": "Acceptance and Eligibility",
           "paras": [
-            "By creating an account or using VIBALK, you confirm that you are at least 18 years old and agree to these Terms of Service, the Privacy Policy, the Community Guidelines, and the Child Safety Standards. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026.",
+            "By creating an account or using VIBALK, you confirm that you are at least 18 years old and agree to these Terms of Service, the Privacy Policy, the Community Guidelines, and the Child Safety Standards. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026.",
             "If you do not agree to these terms, do not use the service."
           ]
         },
@@ -588,7 +588,7 @@ export const legalDocs = {
           "id": "law",
           "title": "Governing Law",
           "paras": [
-            "These terms are governed by the laws of the Republic of Indonesia. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "These terms are governed by the laws of the Republic of Indonesia. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         },
         {
@@ -668,7 +668,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Contact",
           "paras": [
-            "Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         }
       ]
@@ -718,7 +718,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Contact and Effective Date",
           "paras": [
-            "Child and user safety contact: safety@vibalk.com. Legal matters: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "Child and user safety contact: safety@vibalk.com. Legal matters: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         }
       ]
@@ -761,7 +761,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Help",
           "paras": [
-            "Privacy and data: privacy@vibalk.com. General support: support@vibalk.com. Legal: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "Privacy and data: privacy@vibalk.com. General support: support@vibalk.com. Legal: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         }
       ]
@@ -775,7 +775,7 @@ export const legalDocs = {
           "title": "Principles",
           "paras": [
             "We minimize data and retain it only as needed to provide the service, maintain security, handle reports and disputes, or meet legal obligations. Data no longer needed is deleted or anonymized. Backup copies are deleted according to the applicable backup cycle.",
-            "Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         },
         {
@@ -831,7 +831,7 @@ export const legalDocs = {
           "id": "contact",
           "title": "Contact",
           "paras": [
-            "Privacy: privacy@vibalk.com. General: support@vibalk.com. Legal: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Subang, West Java, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
+            "Privacy: privacy@vibalk.com. General: support@vibalk.com. Legal: legal@vibalk.com. Operator: Haerul Muta’aly (Individual Developer), VIBALK, business location Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia. Website: vibalk.com. Contacts: support@vibalk.com (general), privacy@vibalk.com (privacy and personal data), safety@vibalk.com (child and user safety), security@vibalk.com (security vulnerability reports), legal@vibalk.com (legal matters). Effective date: 27 December 2026."
           ]
         }
       ]

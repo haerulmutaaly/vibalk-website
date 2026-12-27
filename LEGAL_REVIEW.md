@@ -7,7 +7,7 @@ Status: **Founder-approved legal documents (27 Desember 2026)** — implemented 
 - Legal Operator: **Haerul Muta’aly**
 - Brand: **VIBALK**
 - Legal Entity: **Individual Developer** (belum ada badan hukum)
-- Business Location: **Subang, Jawa Barat, Indonesia**
+- Business Location: **Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia**
 - Jurisdiction: **Indonesia**
 - Governing Law: **Hukum Republik Indonesia**
 - Effective Date: **27 Desember 2026** (ID) / **27 December 2026** (EN)
@@ -29,7 +29,7 @@ All twelve pages were deployed on 2026-12-27, verified HTTP 200, with language s
 
 ## Remaining notes (not blockers to the published pages)
 
-- **Address disclosure:** Only `Subang, Jawa Barat, Indonesia` was supplied/approved. No street address, legal entity registration number, or business registration number was invented. Google Play public profile for a personal/free app generally shows developer email and country; Play Console account verification still requires the legal address in the account/payment profile; paid apps/IAP or EU DSA trader status may require displaying a full address/phone; Indonesian PDP guidance expects controller identity and address/contact. If counsel or Play Console requires a full street address, Founder must supply it before updating the pages/account.
+- **Address disclosure (resolved 2026-12-27):** Founder supplied official NIB data (OSS, issued 27 December 2026). Published address follows NIB: **Dusun Tanjung Salep, Desa Jatimulya, Kec. Compreng, Kab. Subang, Jawa Barat 41258, Indonesia** (EN: **Dusun Tanjung Salep, Jatimulya Village, Compreng District, Subang Regency, West Java 41258, Indonesia**). No street name was invented because NIB lists none. NIB also records business name `VIBALK DIGITAL TECHNOLOGY` and Skala Kegiatan Usaha `Usaha Mikro`; legal-entity wording remains **Individual Developer** per the earlier Founder decision pending confirmation. The NIB number is not published on the public pages.
 - **Data Safety runtime verification:** call audio/video E2EE classification is supported by code review (WebRTC P2P/TURN, sealed signalling, no recording/media server in app/backend), but production coturn configuration, log retention, and a two-device packet capture have not been verified. Do not finalize the Data Safety audio/call row until that runtime check is done.
 - **Account deletion:** in-app deletion works via Profile → Settings → Delete account; email requests go to `privacy@vibalk.com`; public website form is not implemented. Deletion effects and retained records are described in the published Account Deletion Policy and Data Retention Policy.
 - **Data retention:** only implemented periods (24-hour quota records and 24-hour status display) are stated as fixed durations; other categories are purpose-based without invented durations. Founder/legal may add fixed periods later if required.
